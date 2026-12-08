@@ -1,0 +1,8 @@
+secrets.h
+build/
+*.bin
+*.elf
+*.map
+*.partitions.bin
+.DS_Store
+Thumbs.db
